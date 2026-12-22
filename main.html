@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creative work for Edgar Cayce’s A.R.E.</title>
+<meta name="description" content="Instagram posts, carousels, Pinterest pins and a lead magnet designed for Edgar Cayce’s A.R.E.">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#0D1715;--sand:#294038;--ink:#F2EBDD;--green:#E0B565;--sage:#2F7F74;--white:#F8F2E6;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{background:var(--paper);color:var(--ink);font:400 1rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:300;line-height:1.1}
+h1{font-size:clamp(2.6rem,7vw,5.5rem);max-width:12ch}
+h2{font-size:clamp(2rem,4vw,3rem)}h3{font-size:1.6rem}
+a{color:inherit}:focus-visible{outline:3px solid #6C8A5C;outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--white);padding:.5rem;z-index:9}
+header{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--sand);z-index:5}
+nav{display:flex;gap:1.5rem;overflow-x:auto;padding:1rem 0;white-space:nowrap}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:end;padding:6rem 0 4rem}
+.hero p{max-width:38ch;margin-top:1.5rem}
+.arch{aspect-ratio:3/4;border-radius:999px 999px 0 0;background:var(--green);border:12px solid var(--sage)}
+section{padding:5rem 0;border-top:1px solid var(--sand)}
+.intro{max-width:52ch;margin:.75rem 0 2.5rem}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.pins{columns:4 210px;column-gap:1.25rem}.pins .tile{margin-bottom:1.25rem;break-inside:avoid}
+.tile{display:block;width:100%;border:0;background:none;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.art{position:relative;overflow:hidden;aspect-ratio:var(--r,4/5);container-type:inline-size;background:var(--bg);color:var(--fg);display:grid;place-items:center;padding:10%;text-align:center}
+.art span{font:300 10cqw/1.15 Newsreader,Georgia,serif}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.art{transition:transform .25s}.tile:hover .art{transform:translateY(-4px)}
+.cap{display:block;padding-top:.6rem}
+.car{min-width:0}.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track .art{flex:0 0 100%;scroll-snap-align:start;transform:none}
+.ctl{display:flex;justify-content:space-between;align-items:center;margin-top:.75rem}
+button.round{width:44px;height:44px;border-radius:50%;border:1px solid var(--green);background:none;color:var(--green);cursor:pointer;font-size:1.2rem}
+button.round:hover{background:var(--green);color:var(--white)}button:disabled{opacity:.3;pointer-events:none}
+#lead{background:var(--green);color:var(--white);border:0}
+.lead{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:4rem;align-items:center}
+.lead .art{box-shadow:14px 14px 0 var(--sage)}
+.btn{display:inline-block;padding:.8rem 1.6rem;border:1px solid var(--white);text-decoration:none;margin:0 .75rem .75rem 0}
+.btn.solid,.btn:hover{background:var(--white);color:var(--green)}
+dialog{margin:auto;border:0;background:var(--paper);padding:1rem;width:min(92vw,520px,60vh);min-width:min(92vw,300px)}
+dialog::backdrop{background:rgba(24,30,20,.8)}dialog .art{transform:none}
+footer{padding:3rem 0}
+@media(max-width:720px){.hero,.lead{grid-template-columns:1fr}.hero{padding-top:3.5rem}.arch{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+h1,h2{color:#E0B565}
+.arch{background:linear-gradient(160deg,#3B1F3A,#0F4C4A,#24452F,#3B1F3A);background-size:300% 300%;border-color:#E0B565;border-width:2px;animation:drift 12s ease-in-out infinite alternate}
+#posts{background:#10201C}#carousels{background:#1D1424}#pinterest{background:#0C1C20}
+#lead{background:linear-gradient(135deg,#123D2F,#0F4C4A 55%,#3B1F3A)}
+.btn.solid,.btn:hover{background:#E0B565;color:#14120C;border-color:#E0B565}
+button.round:hover{color:#14120C}
+.art{border:1px solid #ffffff1f;transition:transform .35s,box-shadow .35s}
+.tile:hover .art,.tile:focus-visible .art{transform:translateY(-8px) scale(1.02);box-shadow:0 18px 40px #000a,0 0 0 1px #E0B565}
+nav a{transition:color .25s}nav a:hover{color:#E0B565}
+.hero>div>*{animation:rise .9s both}.hero p{animation-delay:.2s}
+.in{animation:rise .7s backwards}
+dialog[open]{animation:pop .3s}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@keyframes pop{from{opacity:0;transform:scale(.92)}}
+@keyframes drift{to{background-position:100% 100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Sections"><a href="#posts">Instagram posts</a><a href="#carousels">Carousels</a><a href="#pinterest">Pinterest pins</a><a href="#lead">Lead magnet</a></nav></header>
+<main id="main">
+<div class="wrap hero"><div><h1>Creative work for Edgar Cayce’s A.R.E.</h1><p>Social graphics, carousels, pins and a downloadable guide, gathered in one place.</p></div><div class="arch" aria-hidden="true"></div></div>
+<section id="posts"><div class="wrap"><h2>Instagram posts</h2><p class="intro">Single-image designs. Select one to see it larger.</p><div class="grid" id="postGrid"></div></div></section>
+<section id="carousels"><div class="wrap"><h2>Instagram carousels</h2><p class="intro">Swipe, or use the arrows, to move through each set.</p><div class="grid" id="carGrid"></div></div></section>
+<section id="pinterest"><div class="wrap"><h2>Pinterest pins</h2><p class="intro">Vertical designs made for saving.</p><div class="pins" id="pinGrid"></div></div></section>
+<section id="lead"><div class="wrap lead"><div class="art" id="cover" style="--bg:#3B1F3A;--fg:#F3D9A4"></div><div><h2>Lead magnet</h2><p class="intro">A short downloadable guide. Replace this text with two sentences on who it helps and what they’ll get.</p>
+<a class="btn solid" href="assets/lead-magnet.pdf" target="_blank" rel="noopener">View PDF</a><a class="btn" href="assets/lead-magnet.pdf" download>Download PDF</a></div></div></section>
+</main>
+<footer class="wrap">Portfolio of creative work for Edgar Cayce’s A.R.E.</footer>
+<dialog id="box" aria-label="Enlarged design"><div id="big"></div><form method="dialog" class="ctl"><span id="bigCap"></span><button class="round" aria-label="Close">×</button></form></dialog>
+<script>
+/* EDIT HERE: put your image files in assets/ and set img, e.g. img:"assets/post-1.jpg".
+   alt = describe the image for screen readers. An empty img shows a placeholder. */
+const item=(title,img="",alt="")=>({title,img,alt});
+const posts=[item("Make room for stillness"),item("Notice your dreams"),item("A question to sit with"),item("Begin where you are"),item("Five quiet minutes"),item("Join the conversation")];
+const carousels=[
+ {title:"Starting a dream journal",slides:[item("Starting a dream journal"),item("Keep it by the bed"),item("Write before you rise"),item("Look for patterns")]},
+ {title:"A simple morning pause",slides:[item("A simple morning pause"),item("Sit comfortably"),item("Breathe slowly"),item("Set one intention")]},
+ {title:"Reflection prompts",slides:[item("Reflection prompts"),item("What felt true today?"),item("What can you release?")]}];
+const pins=["Evening reflection","Dream journal prompts","A calmer morning","Questions for quiet","Seasonal reset","Return to centre","Gratitude practice","Pause and breathe"].map(t=>item(t));
+const coverImg=""; // e.g. "assets/cover.jpg"
+
+const themes=[["#24452F","#F8F2E6"],["#3B1F3A","#F3D9A4"],["#0F4C4A","#F8F2E6"],["#5A2532","#F8E6D0"]];
+function art(d,i,ratio){
+ const e=document.createElement("div"),[bg,fg]=themes[i%4];
+ e.className="art";e.style.cssText=`--bg:${bg};--fg:${fg};--r:${ratio}`;
+ const s=document.createElement("span");s.textContent=d.title;e.append(s);
+ if(d.img){const m=new Image();m.loading="lazy";m.decoding="async";m.alt=d.alt||d.title;m.onload=()=>s.hidden=true;m.onerror=()=>m.remove();m.src=d.img;e.append(m)}
+ return e;
+}
+function tile(d,i,ratio){
+ const b=document.createElement("button");b.className="tile";b.type="button";
+ const c=document.createElement("span");c.className="cap";c.textContent=d.title;
+ b.append(art(d,i,ratio),c);
+ b.onclick=()=>{big.replaceChildren(art(d,i,ratio));bigCap.textContent=d.title;box.showModal()};
+ return b;
+}
+posts.forEach((d,i)=>postGrid.append(tile(d,i,"4/5")));
+pins.forEach((d,i)=>pinGrid.append(tile(d,i,i%3==1?"1/2":"2/3")));
+box.onclick=e=>{if(e.target===box)box.close()};
+carousels.forEach((c,n)=>{
+ const w=document.createElement("article");w.className="car";
+ w.innerHTML=`<div class="track" tabindex="0"></div><div class="ctl"><button class="round" aria-label="Previous slide">‹</button><span aria-live="polite"></span><button class="round" aria-label="Next slide">›</button></div><h3></h3>`;
+ const t=w.querySelector(".track"),[p,x]=w.querySelectorAll("button"),num=w.querySelector("span");
+ w.querySelector("h3").textContent=c.title;t.setAttribute("aria-label",c.title+" slides");
+ c.slides.forEach((s,i)=>t.append(art(s,n+i,"4/5")));
+ const at=()=>Math.round(t.scrollLeft/(t.clientWidth||1));
+ const show=()=>{const i=at();num.textContent=`${i+1} of ${c.slides.length}`;p.disabled=i==0;x.disabled=i==c.slides.length-1};
+ const go=k=>t.scrollTo({left:(at()+k)*t.clientWidth});
+ t.style.scrollBehavior=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
+ p.onclick=()=>go(-1);x.onclick=()=>go(1);t.addEventListener("scroll",show,{passive:true});
+ carGrid.append(w);show();
+});
+cover.replaceWith(Object.assign(art(item("Your guide title",coverImg),1,"3/4"),{id:"cover"}));
+document.getElementById("cover").style.setProperty("--bg","#3B1F3A");
+const seen=new IntersectionObserver(list=>list.filter(e=>e.isIntersecting).forEach((e,i)=>{e.target.style.animationDelay=i*90+"ms";e.target.classList.add("in");seen.unobserve(e.target)}),{threshold:.1});
+document.querySelectorAll("section h2,.intro,.tile,.car,#cover,.btn").forEach(el=>seen.observe(el));
+</script></body></html>
