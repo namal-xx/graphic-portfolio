@@ -80,6 +80,7 @@ dialog[open]{animation:pop .3s}
    alt = describe the image for screen readers. An empty img shows a placeholder. */
 
 /* Instagram posts */
+const item=(title,img="",alt="")=>({title,img,alt});
 const posts=[
  {...item("Make room for stillness","assets/insta redesign.png"), before:"assets/insta design 1.png"},
  {...item("Notice your dreams","assets/insta redesign 2.png"), before:"assets/before.png"}
