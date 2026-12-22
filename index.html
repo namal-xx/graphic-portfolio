@@ -61,6 +61,7 @@ dialog[open]{animation:pop .3s}
 @keyframes pop{from{opacity:0;transform:scale(.92)}}
 @keyframes drift{to{background-position:100% 100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.pair{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;max-width:640px}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><nav class="wrap" aria-label="Sections"><a href="#posts">Instagram posts</a><a href="#carousels">Carousels</a><a href="#pinterest">Pinterest pins</a><a href="#lead">Lead magnet</a></nav></header>
@@ -79,8 +80,10 @@ dialog[open]{animation:pop .3s}
    alt = describe the image for screen readers. An empty img shows a placeholder. */
 
 /* Instagram posts */
-const item=(title,img="",alt="")=>({title,img,alt});
-const posts=[item("Make room for stillness", "assets/insta redesign.png"),item("Notice your dreams", "assets/insta redesign 2.png")];
+const posts=[
+ {...item("Make room for stillness","assets/insta redesign.png"), before:"assets/before.png"},
+ {...item("Notice your dreams","assets/insta redesign 2.png"), before:"assets/before.png"}
+];
 
 /* Instagram carousels */
 const carousels=[
@@ -107,7 +110,17 @@ function tile(d,i,ratio){
  b.onclick=()=>{big.replaceChildren(art(d,i,ratio));bigCap.textContent=d.title;box.showModal()};
  return b;
 }
-posts.forEach((d,i)=>postGrid.append(tile(d,i,"4/5")));
+
+// A post with a "before" image is shown as a before-and-after pair
+posts.forEach((d,i)=>{
+ if(!d.before){postGrid.append(tile(d,i,"4/5"));return}
+ const pair=document.createElement("div");pair.className="pair";
+ pair.append(
+  tile(item("Before: "+d.title,d.before),1,"4/5"),
+  tile(item("After: "+d.title,d.img,d.alt),0,"4/5"));
+ postGrid.append(pair);
+});
+
 pins.forEach((d,i)=>pinGrid.append(tile(d,i,i%3==1?"1/2":"2/3")));
 box.onclick=e=>{if(e.target===box)box.close()};
 carousels.forEach((c,n)=>{
