@@ -62,6 +62,10 @@ dialog[open]{animation:pop .3s}
 @keyframes drift{to{background-position:100% 100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 .pair{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;max-width:640px}
+
+.pair .art{background:transparent;border-color:transparent}
+.pair .tile{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.pair .cap{font:300 2rem Newsreader,Georgia,serif;color:#E0B565;text-align:center}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><nav class="wrap" aria-label="Sections"><a href="#posts">Instagram posts</a><a href="#carousels">Carousels</a><a href="#pinterest">Pinterest pins</a><a href="#lead">Lead magnet</a></nav></header>
@@ -115,10 +119,11 @@ function tile(d,i,ratio){
 posts.forEach((d,i)=>{
  if(!d.before){postGrid.append(tile(d,i,"4/5"));return}
  const pair=document.createElement("div");pair.className="pair";
- pair.append(
-  tile(item("Before: "+d.title,d.before),1,"4/5"),
-  tile(item("After: "+d.title,d.img,d.alt),0,"4/5"));
- postGrid.append(pair);
+ const before=tile(item("Before: "+d.title,d.before),1,"4/5");
+ const after=tile(item("After: "+d.title,d.img,d.alt),0,"4/5");
+ before.querySelector(".cap").textContent="Before";
+ after.querySelector(".cap").textContent="After";
+ pair.append(before,after); postGrid.append(pair);
 });
 
 pins.forEach((d,i)=>pinGrid.append(tile(d,i,i%3==1?"1/2":"2/3")));
@@ -141,3 +146,4 @@ document.getElementById("cover").style.setProperty("--bg","#3B1F3A");
 const seen=new IntersectionObserver(list=>list.filter(e=>e.isIntersecting).forEach((e,i)=>{e.target.style.animationDelay=i*90+"ms";e.target.classList.add("in");seen.unobserve(e.target)}),{threshold:.1});
 document.querySelectorAll("section h2,.intro,.tile,.car,#cover,.btn").forEach(el=>seen.observe(el));
 </script></body></html>
+
