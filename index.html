@@ -77,11 +77,18 @@ dialog[open]{animation:pop .3s}
 <script>
 /* EDIT HERE: put your image files in assets/ and set img, e.g. img:"assets/post-1.jpg".
    alt = describe the image for screen readers. An empty img shows a placeholder. */
+
+/* Instagram posts */
 const item=(title,img="",alt="")=>({title,img,alt});
-const posts=[item("Make room for stillness"),item("Notice your dreams")];
+const posts=[item("Make room for stillness", "assets/insta redesign.png"),item("Notice your dreams", "assets/insta redesign 2.png")];
+
+/* Instagram carousels */
 const carousels=[
  {title:"Starting a dream journal",slides:[item("Starting a dream journal"),item("Keep it by the bed"),item("Write before you rise"),item("Look for patterns")]},
  {title:"A simple morning pause",slides:[item("A simple morning pause"),item("Sit comfortably"),item("Breathe slowly"),item("Set one intention")]}];
+
+
+/* Pins */
 const pins=["Evening reflection","A calmer morning"].map(t=>item(t));
 const coverImg=""; // e.g. "assets/cover.jpg"
 
